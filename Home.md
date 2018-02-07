@@ -6,8 +6,8 @@ This is a simple discussion forum built with Django 2.0, mainly for educational 
 
 ### How to test run the project:
 
-1. Clone the project 
-2. Go to the project root directory and run `pip install -r requirements.txt` to install all the required packages
+1. Clone the repository
+2. Go to the root directory and run `pip install -r requirements.txt` to install all the required packages
 3. Go to the `src` folder and run the `python manage.py migrate` to create the database
 4. Now run `python manage.py createsuperuser` and fill in the forms to create an admin account
 5. Now run `python manage.py runserver` to start the development server
