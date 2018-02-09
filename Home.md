@@ -8,7 +8,7 @@ This is a simple discussion forum built with Django 2.0, mainly for educational 
 
 1. Clone the repository
 2. Go to the root directory and run `pip install -r requirements.txt` to install all the required packages
-3. Go to the `src` folder and run the `python manage.py migrate` to create the database
+3. Go to the `src` folder and run `python manage.py migrate` to create the database
 4. Now run `python manage.py createsuperuser` and fill in the forms to create an admin account
 5. Now run `python manage.py runserver` to start the development server
 6. visit `localhost:8000/forum` to see the web app running.
